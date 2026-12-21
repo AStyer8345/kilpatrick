@@ -1,0 +1,67 @@
+{
+  "title": "How Do MUD and PID Taxes Affect the Cost of a New Home Near Austin?",
+  "description": "Austin Realtor Crystal Kilpatrick explains how MUD taxes and PID assessments can affect a new-construction home’s monthly cost, what to ask for, and why each property needs its own review.",
+  "date": "2026-12-21",
+  "summary": "MUD taxes and PID assessments can change the real cost of a new home near Austin, even when two homes have similar prices. Before you compare payments, identify every taxing entity or assessment tied to the exact lot, then have your lender use that information in a property-specific estimate.",
+  "intro": "New construction can look especially appealing when you find the right floor plan, a builder incentive, or a community you love. The part I do not want buyers to discover after they are under contract is that the tax picture may be different from the last home they considered. A MUD and a PID are not the same thing, and the right question is never just, “What is the tax rate?” It is, “What will this exact property cost me, and why?”",
+  "sections": [
+    {
+      "heading": "MUDs and PIDs are different tools, even when both affect the carrying cost",
+      "paragraphs": [
+        "A municipal utility district, or MUD, is a type of water district created to provide utility services to a designated area. The Texas Commission on Environmental Quality explains that water districts can include MUDs and provides a district map and owner guidance. In newer communities, a MUD may be part of how water, wastewater, drainage, roads, or other infrastructure is financed.",
+        "A public improvement district, or PID, is a geographically defined district that can finance public improvements or supplemental services that benefit the properties in the district. The City of Austin explains that development PIDs can help finance infrastructure such as roads, utilities, and other facilities, with costs allocated to the properties that receive the benefit. The structure, payment method, term, and total cost are all property- and district-specific."
+      ]
+    },
+    {
+      "heading": "Do not compare two new homes using only the list price or a broad tax estimate",
+      "paragraphs": [
+        "If you are comparing a new home in an Austin-area community with a resale in Southwest Austin, Dripping Springs, Buda, or another Hill Country location, ask your lender to run the payment on the actual lot—not a generic county rate. The estimate should account for the home price, down payment, loan terms, homeowners insurance, HOA dues, and every known property-taxing entity or assessment.",
+        "Get the most current tax information the builder, seller, title company, or taxing authority can provide. For a PID, ask for the service and assessment plan, the current annual amount or rate, the remaining term, payment schedule, and whether it is collected with the tax bill or another way. For a MUD, ask for the current district tax rate and the current property-tax estimate for the lot. These are questions to document before you make a final affordability decision."
+      ]
+    },
+    {
+      "heading": "Why this question matters in the current Austin-area market",
+      "paragraphs": [
+        "Unlock MLS’s November 2026 report shows that affordability is still a real part of the decision: the Austin-Round Rock-San Marcos MSA had a median residential sales price of $382,783 and 6.0 months of inventory. In Hays County, the same report showed a $324,450 median residential sales price and 6.3 months of inventory. Those are broad, MLS-only figures—not tax estimates, neighborhood values, or evidence that one district is a better buy.",
+        "They are useful context for why I would compare the full payment and ownership costs carefully instead of assuming a lower list price means a lower monthly commitment. A newer home can still be the right choice. I just want the decision to be based on the actual lot, current incentives, financing, and future carrying costs—not a shortcut."
+      ]
+    },
+    {
+      "heading": "A practical document checklist before you offer",
+      "paragraphs": [
+        "Ask for the preliminary tax estimate for the exact property, the names of the taxing entities, HOA information, and any MUD or PID notice and supporting plan that applies. Review what is included in the quoted payment and what is not. If the home is still being assessed differently because it is new construction or was previously land, ask the lender how the future estimate was calculated.",
+        "Then decide whether the total works for you without stretching. Your lender can explain the loan and payment estimate, the title company can help identify closing and assessment documents, and the district or local tax authority can confirm its own current rate or assessment information. If a document is unclear or you need legal advice about an obligation, get that advice from a qualified attorney before signing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a MUD tax the same thing as a PID assessment?",
+      "answer": "No. A MUD is a type of water district that can levy property taxes to support district obligations, while a PID is a special-purpose district that can assess properties for improvements or services. The payment structure and documents vary by district, so confirm the details for the specific property."
+    },
+    {
+      "question": "Will a MUD or PID be included in my mortgage payment?",
+      "answer": "It depends on the property, lender, and how the charge is collected. Ask your lender to show exactly what is included in the payment estimate and ask the title company or district how the assessment is billed. Do not assume every charge is handled the same way."
+    },
+    {
+      "question": "How can I find out whether a new home near Austin has a MUD or PID?",
+      "answer": "Ask the builder or seller for the required notices and current property-tax information, then have the title company and lender review the exact lot. The Texas Commission on Environmental Quality also provides a water-district map for researching districts."
+    },
+    {
+      "question": "Can the cost of a MUD or PID change after I buy?",
+      "answer": "Rates, assessments, and payment terms depend on the district and its governing documents. Review the current documents and ask the district or local authority about the current rate, assessment plan, term, and how future changes are handled. Do not base a long-term budget on an informal estimate."
+    }
+  ],
+  "sources": [
+    {"label": "Unlock MLS · November 2026 Central Texas Housing Report", "url": "https://www.unlockmls.com/news/november-2026-central-texas-housing-report"},
+    {"label": "Texas Commission on Environmental Quality · Municipal Utility Districts", "url": "https://www.tceq.texas.gov/agency/subjects-of-interest/utilities/municipal-utility-districts/"},
+    {"label": "City of Austin · Public Improvement Districts", "url": "https://www.austintexas.gov/financial-services/public-improvement-districts"}
+  ],
+  "related": [
+    {"label": "Buy a home in Austin", "url": "/buy/"},
+    {"label": "Dripping Springs 78620 neighborhood guide", "url": "/neighborhoods/dripping-springs-78620/"},
+    {"label": "Buda 78610 neighborhood guide", "url": "/neighborhoods/buda-78610/"},
+    {"label": "Compare Austin-area neighborhoods", "url": "/neighborhoods/compare/"}
+  ],
+  "cta": "If you are comparing new homes, send me the communities or lots you are considering. I can help you line up the property-tax questions, incentives, HOA details, and payment estimates so you are comparing the full picture before you commit."
+}
